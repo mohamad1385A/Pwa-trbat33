@@ -1,0 +1,15 @@
+{
+  "background_color": "#6e2d2d",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Jjjj",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "mohak",
+  "start_url": "/index.html ",
+  "theme_color": "#762424",
+  "id": "1234",
+  "share_target": {
+    "method": "GET"
+  }
+}
